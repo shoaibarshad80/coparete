@@ -1,5 +1,7 @@
 # Minhas Enterprises — Premium Corporate Tech Website
 
+![Language](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white) ![Platform](https://img.shields.io/badge/platform-Web-24292F?logo=project&logoColor=white) ![Stars](https://img.shields.io/github/stars/shoaibarshad80/coparete?style=social) ![Last%20Commit](https://img.shields.io/github/last-commit/shoaibarshad80/coparete/main?label=last%20commit)
+
 A world-class, fully responsive corporate website for **Minhas Enterprises**, a technology company specializing in ERP systems, AI solutions, POS platforms, school management software, and desktop applications. Built with Next.js 16, TypeScript, Tailwind CSS 4, Framer Motion, and Prisma ORM.
 
 ![Tech Stack](https://img.shields.io/badge/Next.js-16-black) ![TypeScript](https://img.shields.io/badge/TypeScript-5-blue) ![Tailwind](https://img.shields.io/badge/Tailwind-4-38BDF8) ![Prisma](https://img.shields.io/badge/Prisma-6-2D3748) ![Supabase Ready](https://img.shields.io/badge/Supabase-Ready-3ECF8E)
@@ -437,3 +439,9 @@ This project is proprietary software owned by Minhas Enterprises.
 **shabii804**  
 GitHub: [@shabii804](https://github.com/shabii804)  
 Repository: [https://github.com/shabii804/coparete](https://github.com/shabii804/coparete)
+
+---
+
+⭐ **Found this project useful? Give it a star — it really helps!**
+
+Connect: [GitHub](https://github.com/shoaibarshad80) · [Portfolio](https://shoaibarshad-seven.vercel.app) · [LinkedIn](https://linkedin.com/in/shoaib-arshad-24200339b)
